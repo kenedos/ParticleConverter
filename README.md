@@ -137,6 +137,6 @@ python convert.py
 python convert.py --info path/to/file.psb
 ```
 
-## License
+## Credits
 
-MIT
+All credits go to [SalmanTKhan](https://github.com/SalmanTKhan)
